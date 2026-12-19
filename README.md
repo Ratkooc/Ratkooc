@@ -11,7 +11,7 @@
 
 ──────────────────────────────────────────────
 
-Languages
+Technologies
 
 - Typescript
 - Javascript
