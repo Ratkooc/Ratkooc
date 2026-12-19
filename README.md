@@ -6,9 +6,9 @@
 
 > Luigy Ratko
 
-High school student passionate about technology and software development.
-passionate about technology and software development.
-long-term goal is to expand my knowledge into Back-end Development and Databases.
+- High school student passionate about technology and software development.
+- passionate about technology and software development.
+- long-term goal is to expand my knowledge into Back-end Development and Databases.
 
 ──────────────────────────────────────────────
 
