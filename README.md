@@ -14,27 +14,6 @@
 
 Languages
 
-- HTML5
-- CSS3
-
-──────────────────────────────────────────────
-
-Future Learning Goals
-
-- JavaScript
-- TypeScript
-- Back-end Development
-- Databases
-
-──────────────────────────────────────────────
-
-Idiom
-
-- Portuguese — Native
-- English — B2
-- Spanish — Currently Learning
-- Japanese — Currently Learning
-
 ──────────────────────────────────────────────
 
 Current Focus :: Front-end Development
