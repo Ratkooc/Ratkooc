@@ -14,6 +14,9 @@
 
 Languages
 
+- Typescript
+- Javascript
+
 ──────────────────────────────────────────────
 
 Current Focus :: Front-end Development
